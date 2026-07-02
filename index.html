@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="#">🎨 Art Gallery</a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Artists</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Heading -->
+    <div class="container mt-5">
+        <h1 class="text-center text-primary mb-4">
+            🎨 Creative Art Gallery
+        </h1>
+
+        <p class="text-center text-secondary mb-5">
+            Explore beautiful artworks from talented artists.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100 shadow">
+                    <img src="sunset.jfif" class="card-img-top" alt="Artwork">
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">Sunset Painting</h5>
+                        <p class="card-text">A beautiful sunset landscape with vibrant colors.</p>
+                        <button class="btn btn-danger">View Artwork</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100 shadow">
+                    <img src="nature.jpg" class="card-img-top" alt="Artwork">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Nature Art</h5>
+                        <p class="card-text">Inspired by forests and natural beauty.</p>
+                        <button class="btn btn-success">View Artwork</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+                <div class="card h-100 shadow">
+                    <img src="abstract.jfif" class="card-img-top" alt="Artwork">
+                    <div class="card-body">
+                        <h5 class="card-title text-warning">Abstract Design</h5>
+                        <p class="card-text">Modern abstract artwork with unique shapes.</p>
+                        <button class="btn btn-warning">View Artwork</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
